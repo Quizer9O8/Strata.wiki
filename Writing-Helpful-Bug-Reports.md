@@ -31,7 +31,7 @@ Knowing what version of Forge you're using is very important for me to know as t
 
 The more information you can share, the better! Sharing pictures, videos and logs  of the bug can very crucial for solving the problem you're experiencing. Also if you know what version of Java you are using and what operating system you are using (Windows 7, Windows 10, OSX, for example), be sure to write it down in the specified field of the bug report.
 
-**Note:** For logs please use [https://pastebin.com/](https://pastebin.com/) to link towards these logs or an alternative which is similar.
+_**Note:** For logs please use [https://pastebin.com/](https://pastebin.com/) to link towards these logs or an alternative which is similar._
 
 **"This is broken and this is broken, and this..."**
 
