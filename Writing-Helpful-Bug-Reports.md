@@ -40,8 +40,8 @@ I know you're eager to get all of your bugs fixed, but if you stuff them all in 
 
 Useful Link(s):
 
-**Homepage:**[https://github.com/Quizer9O8/Strata](https://github.com/Quizer9O8/Strata)
+**Homepage:** [https://github.com/Quizer9O8/Strata](https://github.com/Quizer9O8/Strata)
 
-**Releases:**[https://github.com/Quizer9O8/Strata/releases](https://github.com/Quizer9O8/Strata/releases)
+**Releases:** [https://github.com/Quizer9O8/Strata/releases](https://github.com/Quizer9O8/Strata/releases)
 
-**Issues:**[https://github.com/Quizer9O8/Strata/issues](https://github.com/Quizer9O8/Strata/issues)
+**Issues:** [https://github.com/Quizer9O8/Strata/issues](https://github.com/Quizer9O8/Strata/issues)
