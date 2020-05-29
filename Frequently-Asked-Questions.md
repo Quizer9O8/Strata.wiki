@@ -1,4 +1,4 @@
-## With what mod(s) does Strata work?
+## With what mods does Strata work?
 As of right now Strata only works exclusively with [TerraForged](https://github.com/TerraForged/TerraForged). I have currently no plans or intention to change this.
 ***
 ## Can Strata be used alongside other mods?
