@@ -1,1 +1,1 @@
-Welcome to FAQ (Frequently Asked Questions)
+Welcome to FAQ (Frequently Asked Questions)!
