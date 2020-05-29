@@ -35,3 +35,8 @@ The more information you can share, the better! Sharing pictures, videos and log
 **"This is broken and this is broken, and this..."**
 
 I know you're eager to get all of your bugs fixed, but if you stuff them all in one bug report, chances are they'll get lost or it will just make things more confusing. Make one bug report per bug, that way you can be as specific and detailed as possible and I can focus on one bug at a time.
+***
+
+Useful Link(s):
+
+[https://github.com/Quizer9O8/Strata/issues](https://github.com/Quizer9O8/Strata/issues)
