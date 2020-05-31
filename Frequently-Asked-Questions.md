@@ -15,7 +15,7 @@ Yes, they do generate throughout the world. However this is only exclusive to th
 You do have my consent to use Strata in a modpack whether it's private or public.
 ***
 ## Will you backport the mod to previous versions of Minecraft?
-No, maintaining a mod for the current version of Minecraft is already quite a task and to ensure my mod will work with TerraForged I'll update it whenever TerraForged updates to the next version accordingly. The mod is open-source so feel free to make a backport of the mod.
+No, maintaining a mod for the current version of Minecraft is already quite a task and to ensure the quality of my mod won't suffer I'll update it whenever TerraForged updates to the next version accordingly. The mod is open-source so feel free to make a backport of the mod.
 ***
 ## What is this mod based of?
 This mod is based on real life rocks found throughout the world that makes the very foundation we're all standing on.
