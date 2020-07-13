@@ -22,3 +22,6 @@ This mod is based on real life rocks found throughout the world that makes the v
 ***
 ## The amount of blocks available is limited. Is this all?
 That is far from it. Right now I've chosen to start small and push out small updates expanding amount of blocks available until I'm satisfied with it.
+***
+## I want to enable/disable certain stones from spawning, where can I do this?
+Normally you do this via the config folder but as it is now Strata doesn't have a config file to modify things yet. This will be implemented in one of the future updates.
