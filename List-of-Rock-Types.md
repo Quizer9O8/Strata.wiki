@@ -4,6 +4,10 @@ This page describes a list of rock types which can be found in the world. There 
 ## A'a
 ## Adakite
 ## Basalt
+**Raw**
+**Cobblestone**
+**Polished**
+**Bricks**
 ## Gabbro
 ## Pahoehoe
 # Metamorphic Rocks
