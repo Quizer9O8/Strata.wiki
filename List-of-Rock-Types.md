@@ -2,25 +2,103 @@ This page describes a list of rock types which can be found in the world. There 
 
 # Igneous Rocks
 ## A'a
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Adakite
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Basalt
-### Raw
+### Natural
 ### Cobblestone
 ### Mossy Cobblestone
 ### Polished
 ### Bricks
 ### Mossy Bricks
 ## Gabbro
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Pahoehoe
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 # Metamorphic Rocks
 ## Amphibolite
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Eclogite
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Gneiss
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Marble
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Schist
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 # Sedimentary Rocks
 ## Argillite
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Chalk
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Jaspillite
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Limestone
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
 ## Shale
