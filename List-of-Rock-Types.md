@@ -6,8 +6,10 @@ This page describes a list of rock types which can be found in the world. There 
 ## Basalt
 ### Raw
 ### Cobblestone
+### Mossy Cobblestone
 ### Polished
 ### Bricks
+### Mossy Cobblestone
 ## Gabbro
 ## Pahoehoe
 # Metamorphic Rocks
