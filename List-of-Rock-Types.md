@@ -8,7 +8,6 @@ This page describes a list of rock types which can be found in the world. There 
 ### Cobblestone
 ### Polished
 ### Bricks
-#### Test
 ## Gabbro
 ## Pahoehoe
 # Metamorphic Rocks
