@@ -25,3 +25,6 @@ That is far from it. Right now I've chosen to start small and push out small upd
 ***
 ## I want to enable/disable certain stones from spawning, where can I do this?
 Normally you do this via the config folder but as it is now Strata doesn't have a config file to modify things yet. This will be implemented in one of the future updates.
+***
+## I see your mod is also available on suspicious-site.com, can I download it from here as well?
+**DO NOT** and I repeat **DO NOT** download anything from sketchy websites that publishes my mod on their page as they can hide viruses inside of the folders which once downloaded can do malicious things on your computer. Only download from a direct source like [https://www.curseforge.com/minecraft/mc-mods/strata-forge-edition](https://www.curseforge.com/minecraft/mc-mods/strata-forge-edition) or [https://github.com/Quizer9O8/Strata](https://github.com/Quizer9O8/Strata). 
