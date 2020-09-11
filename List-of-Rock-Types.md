@@ -2,6 +2,7 @@ This page describes a list of rock types which can be found in the world. There 
 
 # Igneous Rocks
 ## A'a
+![](https://github.com/Quizer9O8/docs/tree/master/images/strata/Aa.png)
 ## Adakite
 ### Natural
 ### Cobblestone
