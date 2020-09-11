@@ -1,15 +1,45 @@
 This page describes a list of rock types which can be found in the world. There different classifications for each of these major rocks. Those three major types of rock are: Igneous Rocks, Metamorphic Rocks and Sedimentary Rocks.
 # Igneous Rocks
 ## A'a
-![](https://github.com/quizer9o8/docs/blob/master/strata/wiki/images/Aa.png)
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
+### Redstone
 ## Adakite
-![](https://github.com/quizer9o8/docs/blob/master/strata/wiki/images/Adakite.png)
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
+### Redstone
 ## Basalt
-
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
+### Redstone
 ## Gabbro
-
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
+### Redstone
 ## Pahoehoe
-![](https://github.com/quizer9o8/docs/blob/master/strata/wiki/images/Pahoehoe.png)
+### Natural
+### Cobblestone
+### Mossy Cobblestone
+### Polished
+### Bricks
+### Mossy Bricks
+### Redstone
 # Metamorphic Rocks
 ## Amphibolite
 ### Natural
@@ -18,6 +48,7 @@ This page describes a list of rock types which can be found in the world. There 
 ### Polished
 ### Bricks
 ### Mossy Bricks
+### Redstone
 ## Eclogite
 ### Natural
 ### Cobblestone
