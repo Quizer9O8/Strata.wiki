@@ -2,12 +2,7 @@ This page describes a list of rock types which can be found in the world. There 
 
 # Igneous Rocks
 ## A'a
-### Natural
-### Cobblestone
-### Mossy Cobblestone
-### Polished
-### Bricks
-### Mossy Bricks
+![](https://imgur.com/yNIdDHa)
 ## Adakite
 ### Natural
 ### Cobblestone
