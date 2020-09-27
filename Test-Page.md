@@ -1,1 +1,13 @@
-This is a test page!
+# Igneous Rocks
+<details>
+  <summary>A'ā</summary>
+  Your content here...
+  > markup like blockquote's should even work on github!
+  more content here...
+</details>
+<details>
+  <summary>Your header here! (Click to expand)</summary>
+  Your content here...
+  > markup like blockquote's should even work on github!
+  more content here...
+</details>
