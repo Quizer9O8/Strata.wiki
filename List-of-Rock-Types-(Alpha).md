@@ -32,4 +32,14 @@
 
 ## Sedimentary Rocks
 
+### Argillite
+### Arkose
+### Breccia
+### Chalk
+### Claystone
+### Dolomite
+### Jaspillite
+### Limestone
+### Mudstone
+### Shale
 
