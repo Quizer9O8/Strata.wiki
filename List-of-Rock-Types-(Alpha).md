@@ -1,8 +1,8 @@
 |Contents| 
 |-| 
 |[Igneous Rocks](https://github.com/Quizer9O8/Strata/wiki/List-of-Rock-Types-(Alpha)#igneous-rocks)|
-|[Metamorphic Rocks]https://github.com/Quizer9O8/Strata/wiki/List-of-Rock-Types-(Alpha)#metamorphic-rocks|
-|[Sedimentary Rocks]https://github.com/Quizer9O8/Strata/wiki/List-of-Rock-Types-(Alpha)#sedimentary-rocks|
+|[Metamorphic Rocks](https://github.com/Quizer9O8/Strata/wiki/List-of-Rock-Types-(Alpha)#metamorphic-rocks|
+|[Sedimentary Rocks](https://github.com/Quizer9O8/Strata/wiki/List-of-Rock-Types-(Alpha)#sedimentary-rocks|
 
 ## Igneous Rocks
 
