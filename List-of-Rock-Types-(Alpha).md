@@ -7,10 +7,28 @@
 ## Igneous Rocks
 
 ### Aa
-<details><summary>Description</summary><p>Basaltic lava with a crumpled appearance</p></details>
-
+### Adakite
+### Basalt
+### Dacite
+### Dunite
+### Gabbro
+### Komatiite
+### Pahoehoe
+### Pegmatite
+### Phonolite
 
 ## Metamorphic Rocks
+
+### Amphibolite
+### Cataclasite
+### Eclogite
+### Gneiss
+### Marble
+### Migmatite
+### Phyllite
+### Schist
+### Slate
+### Soapstone
 
 ## Sedimentary Rocks
 
